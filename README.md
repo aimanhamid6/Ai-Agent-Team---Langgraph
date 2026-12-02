@@ -2,7 +2,7 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
-![Alt text description](path/to/image.png)
+![Alt text description]("image/Screenshot-2026-12-02-192417.png")
 
 ## Live Links
 
