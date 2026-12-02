@@ -2,6 +2,13 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
+## Live Links
+
+- **Frontend:** [https://ai-agent-team-langgraph-ten.vercel.app](https://ai-agent-team-langgraph-ten.vercel.app)
+- **Backend API:** [https://ai-agent-team-langgraph-production.up.railway.app](https://ai-agent-team-langgraph-production.up.railway.app)
+ (Swagger docs at `/docs`)
+
+
 ## What it is for
 
 - Generating small Python programs (up to 10 files, under 30,000 characters each)
@@ -9,12 +16,6 @@ You describe a Python program, and a team of AI agents plans it, writes it and r
 - Learning how a supervisor-based multi-agent system works
 
 It does **not** run or test the generated code. Review is by reading only.
-
-## Live Links
-
-- **Frontend:** [https://ai-agent-team-langgraph-ten.vercel.app](https://ai-agent-team-langgraph-ten.vercel.app)
-- **Backend API:** [https://ai-agent-team-langgraph-production.up.railway.app](https://ai-agent-team-langgraph-production.up.railway.app)
- (Swagger docs at `/docs`)
 
 ## Why it is built this way
 
