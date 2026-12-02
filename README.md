@@ -12,8 +12,9 @@ It does **not** run or test the generated code. Review is by reading only.
 
 ## Live Links
 
-- **Frontend:** [[https://your-frontend-url.com](https://your-frontend-url.com)](https://ai-agent-team-langgraph-ten.vercel.app/)
-- **Backend API:** [[https://your-backend-url.com](https://your-backend-url.com) (Swagger docs at `/docs`)](https://ai-agent-team-langgraph-production.up.railway.app/)
+- **Frontend:** [https://ai-agent-team-langgraph-ten.vercel.app](https://ai-agent-team-langgraph-ten.vercel.app)
+- **Backend API:** [https://ai-agent-team-langgraph-production.up.railway.app](https://ai-agent-team-langgraph-production.up.railway.app)
+ (Swagger docs at `/docs`)
 
 ## Why it is built this way
 
